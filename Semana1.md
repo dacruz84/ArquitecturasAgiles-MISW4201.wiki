@@ -1,1 +1,5 @@
-Semana1 Home
+ASR-01 Disponibilidad: Como usuario institucional o comercial, cuando accedo a la plataforma desde cualquier país, dado que el sistema debe estar disponible 24/7 quiero poder ingresar a ella sin errores ni caídas para garantizar la continuidad del servicio esto debe suceder con una disponibilidad mensual del 99.95%
+
+ASR-02 Seguridad: Como sistema debo denegar el acceso a usuarios no autorizados cuando intenten consultar pedidos sensibles, para generar una alerta automática esto debe suceder en menos de 2 segundos.
+
+ASR-03 Seguridad: Como usuario administrativo, quiero que el sistema requiera autenticación multifactor en accesos desde redes externas, para reducir el riesgo de intrusiones, esto debe sucder en un tiempo de validación ≤ 5s. (No esta implícita la medida pero estoy asumiendo algo estándar)
