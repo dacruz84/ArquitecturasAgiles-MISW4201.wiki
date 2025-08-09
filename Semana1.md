@@ -16,3 +16,5 @@ ASR-07 Seguridad: Como administrador del sistema cuando defino permisos de usuar
 
 ASR-08 Seguridad: Como sistema de seguridad cuando detecto accesos no permitidos o duplicación de pedidos dado que estas operaciones son críticas quiero generar una alerta automática para notificar al equipo de seguridad esto debe suceder en ≤ 2 segundos.
 
+ASR-09 Seguridad: Como actor malicioso cuando intento ejecutar un ataque de inyección SQL o XSS dado que el sistema debe ser resiliente ante vulnerabilidades conocidas quiero que el sistema detecte y bloquee la amenaza para evitar compromisos de seguridad esto debe suceder con detección y bloqueo inmediato.
+
