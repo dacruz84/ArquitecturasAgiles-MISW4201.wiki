@@ -1,4 +1,4 @@
-# Architecturally Significant Requirements (ASR) - MediSupply: Optimización de la cadena de suministros médicos​
+# Architecturally Significant Requirements (ASR)
 
 ### ASR-01 Disponibilidad: 
 Como usuario institucional o comercial, cuando accedo a la plataforma desde cualquier país, dado que el sistema debe estar disponible 24/7 quiero poder ingresar a ella sin errores ni caídas para garantizar la continuidad del servicio esto debe suceder con una disponibilidad mensual del 99.95%
