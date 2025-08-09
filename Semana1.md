@@ -10,11 +10,11 @@ ASR-05 Disponibilidad: Como arquitecto de sistemas cuando defino el despliegue d
 
 ASR-06 Disponibilidad: Como sistema cuando hay campañas sanitarias dado que la carga de pedidos aumenta quiero procesar hasta 400 pedidos por minuto, para mantener el rendimiento esto debe suceder con escalado automático horizontal.
 
-ASR-06 Disponibilidad: Como usuario cuando accedo desde cualquier país o zona horaria dado que la plataforma debe operar 7x24x365 quiero un acceso seguro y continuo para garantizar cobertura regional esto debe suceder con autenticación y disponibilidad constante.
+ASR-07 Disponibilidad: Como usuario cuando accedo desde cualquier país o zona horaria dado que la plataforma debe operar 7x24x365 quiero un acceso seguro y continuo para garantizar cobertura regional esto debe suceder con autenticación y disponibilidad constante.
 
-ASR-07 Seguridad: Como administrador del sistema cuando defino permisos de usuario dado que cada rol tiene responsabilidades diferentes quiero asignar y validar accesos por rol para proteger datos y funciones esto debe suceder con verificación en tiempo real.
+ASR-08 Seguridad: Como administrador del sistema cuando defino permisos de usuario dado que cada rol tiene responsabilidades diferentes quiero asignar y validar accesos por rol para proteger datos y funciones esto debe suceder con verificación en tiempo real.
 
-ASR-08 Seguridad: Como sistema de seguridad cuando detecto accesos no permitidos o duplicación de pedidos dado que estas operaciones son críticas quiero generar una alerta automática para notificar al equipo de seguridad esto debe suceder en ≤ 2 segundos.
+ASR-09 Seguridad: Como sistema de seguridad cuando detecto accesos no permitidos o duplicación de pedidos dado que estas operaciones son críticas quiero generar una alerta automática para notificar al equipo de seguridad esto debe suceder en ≤ 2 segundos.
 
-ASR-09 Seguridad: Como actor malicioso cuando intento ejecutar un ataque de inyección SQL o XSS dado que el sistema debe ser resiliente ante vulnerabilidades conocidas quiero que el sistema detecte y bloquee la amenaza para evitar compromisos de seguridad esto debe suceder con detección y bloqueo inmediato.
+ASR-10 Seguridad: Como actor malicioso cuando intento ejecutar un ataque de inyección SQL o XSS dado que el sistema debe ser resiliente ante vulnerabilidades conocidas quiero que el sistema detecte y bloquee la amenaza para evitar compromisos de seguridad esto debe suceder con detección y bloqueo inmediato.
 
