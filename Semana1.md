@@ -2,4 +2,11 @@ ASR-01 Disponibilidad: Como usuario institucional o comercial, cuando accedo a l
 
 ASR-02 Seguridad: Como sistema debo denegar el acceso a usuarios no autorizados cuando intenten consultar pedidos sensibles, para generar una alerta automática esto debe suceder en menos de 2 segundos.
 
-ASR-03 Seguridad: Como usuario administrativo, quiero que el sistema requiera autenticación multifactor en accesos desde redes externas, para reducir el riesgo de intrusiones, esto debe suceder en un tiempo de validación ≤ 5s. (No esta implícita la medida pero estoy asumiendo algo estándar)
+ASR-03 Seguridad: Como usuario administrativo, quiero que el sistema requiera autenticación multifactor en accesos desde redes externas, para reducir el riesgo de intrusiones, esto debe suceder en un tiempo de validación ≤ 5s. (No esta implícita la medida pero estoy asumiendo algo estándar).
+
+ASR-04 Disponibilidad: Como ingeniero de infraestructura cuando despliego una nueva versión, dado que el servicio no puede detenerse quiero realizar el despliegue sin cortes para garantizar continuidad esto debe suceder mediante zero-downtime deployment.
+
+ASR-05 Disponibilidad: Como arquitecto de sistemas cuando defino el despliegue dado que se requieren múltiples zonas de disponibilidad quiero distribuir servicios críticos para asegurar resiliencia esto debe suceder con redundancia en al menos 2 zonas por región.
+
+ASR-06 Disponibilidad: Como sistema cuando hay campañas sanitarias dado que la carga de pedidos aumenta quiero procesar hasta 400 pedidos por minuto, para mantener el rendimiento esto debe suceder con escalado automático horizontal.
+
