@@ -21,7 +21,7 @@ Como ingeniero de infraestructura, cuando despliego una nueva versión, dado que
 ### ASR-06 Disponibilidad: 
 Como arquitecto de sistemas, cuando defino el despliegue, dado que el sistema está en operación normal y requiere alta disponibilidad en múltiples zonas geográficas, quiero distribuir los servicios críticos, para asegurar la resiliencia ante fallos, esto debe suceder con redundancia en al menos dos zonas de disponibilidad por región.
 
-### ASR-07 Disponibilidad: 
+### ASR-07 Escalabilidad: 
 Como sistema, cuando se produce una campaña sanitaria que aumenta la carga de pedidos, dado que el sistema está operando en condiciones de alta demanda con picos temporales de carga, quiero procesar hasta 400 pedidos por minuto, para mantener el rendimiento durante el evento, esto debe suceder mediante escalado automático horizontal.
 
 ### ASR-08 Seguridad: 
