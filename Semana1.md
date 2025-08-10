@@ -6,7 +6,7 @@ Como usuario institucional o comercial, cuando accedo a la plataforma desde cual
 ### ASR-02 Seguridad: 
 Como sistema, cuando un usuario no autorizado intente consultar pedidos sensibles, dado que la consulta se realiza a través de la plataforma en un entorno de producción con autenticación y autorización activas y el sistema está operando en condiciones normales, quiero denegar la solicitud de acceso, para prevenir el acceso no autorizado a información sensible, esto debe suceder registrando el evento en el sistema de auditoría y generando automáticamente una alerta de seguridad.
 
-### ASR-03 — Latencia
+### ASR-03 Latencia
 Como sistema, cuando se detecta un acceso no autorizado, dado que el sistema está operando en condiciones normales, quiero generar la alerta de seguridad, para que el equipo de seguridad reaccione rápidamente, esto debe suceder en un tiempo máximo de 2 segundos.
 
 ### ASR-03 Seguridad: 
