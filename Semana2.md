@@ -43,3 +43,15 @@ Como actor malicioso, cuando intento ejecutar un ataque de inyección SQL o XSS,
 
 ### ASR-01:
 Como pipeline de despliegue continuo, quiero revertir automáticamente a la versión estable anterior para recuperar el servicio, dado que se detecta error crítico tras un despliegue en operación no normal, se medirá por una recuperación total en menos de 5 minutos.
+
+### ASR-D01:
+#### Disponibilidad del módulo de pedidos durante fallas de integración
+Como representante comercial, cuando intento crear un pedido desde la aplicación móvil. Dado que las integraciones con sistemas regulatorios externos están temporalmente no disponibles yo quiero poder crear y registrar el pedido para que no se pierda la venta y pueda completar mi visita comercial. Esto debe suceder permitiendo el registro del pedido con validación diferida de normativas
+
+### ASR-D02:
+#### Disponibilidad durante mantenimientos programados
+Como ingeniero de infraestructura, cuando necesito actualizar algoritmos de rutas logísticas. Dado que el sistema está en operación normal y se requiere zero-downtime deployment yo quiero realizar la actualización sin interrumpir el servicio para que las operaciones críticas de logística continúen funcionando. Esto debe suceder mediante despliegue gradual sin afectar la disponibilidad del sistema
+
+### ASR-D03:
+#### Disponibilidad durante actualización de inventarios masivos
+Como sistema de inventarios, cuando se ejecutan actualizaciones masivas de productos (carga de catálogos externos). Dado que el sistema está en operación normal y se requiere procesar hasta 5,500 referencias de productos yo quiero mantener la disponibilidad de consultas de inventario para que los comerciales puedan seguir consultando disponibilidad mientras se actualizan los catálogos. Esto debe suceder manteniendo disponibilidad del módulo de consultas durante todo el proceso de carga masiva
