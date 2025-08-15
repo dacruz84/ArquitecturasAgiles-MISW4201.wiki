@@ -41,8 +41,17 @@ Como actor malicioso, cuando intento ejecutar un ataque de inyección SQL o XSS,
 
 # ASRs de Disponibilidad
 
-### ASR-01:
+### ASR-13:
 Como pipeline de despliegue continuo, quiero revertir automáticamente a la versión estable anterior para recuperar el servicio, dado que se detecta error crítico tras un despliegue en operación no normal, se medirá por una recuperación total en menos de 5 minutos.
+
+### ASR-14:
+Como componente de orquestación de pedidos, cuando envío un mensaje de confirmación y detecto que el nodo de mensajería principal está caído,
+dado que el sistema está en un estado parcial de servicio por fallo en la cola principal, quiero reenviar el mensaje a un nodo secundario disponible,
+para no interrumpir el flujo de confirmaciones, esto debe suceder sin pérdida de mensajes y con un retraso máximo de 5 segundos.
+
+### ASR-15:
+Como sistema de inventarios, cuando detecto que un lote de registros está corrupto o inconsistente en la base de datos, dado que el sistema se encuentra en un estado de recuperación de datos, quiero aislar los registros afectados y seguir sirviendo las consultas con el resto de la información íntegra,
+para mantener la disponibilidad del módulo de consultas, esto debe suceder aplicando reglas de degradación y registro de incidencia en menos de 5 segundos.
 
 ### ASR-D01:
 #### Disponibilidad del módulo de pedidos durante fallas de integración
