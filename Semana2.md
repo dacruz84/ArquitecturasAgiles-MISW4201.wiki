@@ -82,7 +82,7 @@ Como módulo de pagos, cuando una solicitud al Gateway tarde más de 3 s o devue
 
 ### ASR-20: 
 #### token anti-duplicado (idempotencia)
-Como módulo de pagos, cuando un usuario envíe varias solicitudes de pago por reintentos manuales o fallos de conectividad, dado que el sistema se encuentra en un estado de múltiples intentos simultáneos en una alta demanda por ofertas de temporada, quiero usar un token de idempotencia por transacción, para asegurar que solo se procese un cobro único y mantener disponible el flujo de pago, esto debe suceder guardando el resultado de la primera operación válida y devolviéndolo en solicitudes posteriores con el mismo token; el tiempo de respuesta de validación del token debe ser ≤ 2 s.
+Como integración del sistema con módulo de pagos externos, cuando varios usuarios envíen multiples solicitudes de pago por reintentos manuales o fallos de conectividad, dado que el sistema está en estado de alta concurrencia por compras paralelas masivas, quiero usar un token de idempotencia por transacción, para asegurar que solo se procese un cobro único y mantener disponible el flujo de integración de pago. Esto debe suceder guardando el resultado de la primera operación válida y devolviéndolo en solicitudes posteriores con el mismo token; el tiempo de validación del token debe ser ≤ 2 segundos.
 
 ### ASR-21: 
 #### Disponibilidad de notificaciones de pedido con bandeja in-app
