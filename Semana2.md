@@ -64,7 +64,7 @@ Enunciado: “La plataforma debe asegurar la disponibilidad de la información d
 
 ### ASR-D01:
 #### Disponibilidad del módulo de pedidos durante fallas de integración
-Como representante comercial, cuando intento crear un pedido desde la aplicación móvil. Dado que las integraciones con sistemas regulatorios externos están temporalmente no disponibles yo quiero poder crear y registrar el pedido para que no se pierda la venta y pueda completar mi visita comercial. Esto debe suceder permitiendo el registro del pedido con validación diferida de normativas
+Como representante comercial, cuando intento crear un pedido desde la aplicación móvil. Dado que las integraciones con sistemas regulatorios externos están temporalmente no disponibles yo quiero poder crear y registrar el pedido para que no se pierda la venta y pueda completar mi visita comercial. Esto debe suceder permitiendo el registro del pedido con validación diferida de normativas - 5 minutos
 
 ### ASR-D02:
 #### Disponibilidad durante mantenimientos programados
