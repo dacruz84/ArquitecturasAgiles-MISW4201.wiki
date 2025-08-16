@@ -62,15 +62,15 @@ para mantener la disponibilidad del módulo de consultas, esto debe suceder apli
 
 Enunciado: “La plataforma debe asegurar la disponibilidad de la información de inventarios y productos, manteniendo la integridad y confiabilidad de los datos para los usuarios, aun cuando se presenten problemas en los registros.”
 
-### ASR-D01:
+### ASR-16:
 #### Disponibilidad del módulo de pedidos durante fallas de integración
 Como representante comercial, cuando intento crear un pedido desde la aplicación móvil. Dado que las integraciones con sistemas regulatorios externos están temporalmente no disponibles yo quiero poder crear y registrar el pedido para que no se pierda la venta y pueda completar mi visita comercial. Esto debe suceder permitiendo el registro del pedido con validación diferida de normativas a completarse en ≤ 5 minutos.
 
-### ASR-D02:
+### ASR-17:
 #### Disponibilidad durante mantenimientos programados
 Como ingeniero de infraestructura, cuando necesito actualizar algoritmos de rutas logísticas. Dado que el sistema está en operación normal y se requiere zero-downtime deployment yo quiero realizar la actualización sin interrumpir el servicio para que las operaciones críticas de logística continúen funcionando. Esto debe suceder mediante despliegue gradual sin afectar la disponibilidad del sistema (100% durante la actualización).
 
-### ASR-D03:
+### ASR-18:
 #### Disponibilidad durante actualización de inventarios masivos
 Como sistema de inventarios, cuando se ejecutan actualizaciones masivas de productos (carga de catálogos externos). Dado que el sistema está en operación normal y se requiere procesar hasta 5,500 referencias de productos yo quiero mantener la disponibilidad de consultas de inventario para que los comerciales puedan seguir consultando disponibilidad mientras se actualizan los catálogos. Esto debe suceder manteniendo la disponibilidad del módulo de consultas durante todo el proceso de carga masiva y el tiempo de respuesta de cada consulta ≤ 2 segundos.
 
@@ -83,8 +83,8 @@ Como módulo de pedidos, cuando la validación de normativas tarde demasiado o d
 Como módulo de pagos, cuando una solicitud de cobro al Gateway tarde demasiado o devuelva un error transitorio, dado que el usuario puede volver a intentar el pago, quiero hacer un único reintento inmediato y usar un token que evite cobros repetidos, para mantener disponible el checkout y evitar pagos duplicados, esto debe suceder dejando el pago en estado pendiente si no se confirma y permitiendo que el usuario lo intente después.
 
 ### ASR-21: 
-#### Fallback a bandeja in-app
-Como módulo de notificaciones, cuando falle el envío por el proveedor principal, dado que el usuario debe recibir el mensaje, quiero guardar la notificación en una bandeja interna de la aplicación y mostrar un aviso en la pantalla, para garantizar que el usuario la vea aunque falle el envío externo, esto debe suceder registrando el mensaje como pendiente y mostrándolo en el siguiente inicio de sesión.
+#### Disponibilidad de notificaciones de pedido con bandeja in-app
+Como módulo de notificaciones, cuando se confirma un pedido, dado que en producción el proveedor externo de mensajería puede estar temporalmente indisponible, quiero guardar la notificación en una bandeja interna y mostrar un aviso en pantalla para asegurar que el usuario la reciba aun con la indisponibilidad externa. Esto debe suceder garantizando una entrega efectiva del 100% de los mensajes de notificación por intento, considerándose “entregado” si hay acuse del proveedor externo o si queda persistido en la bandeja in-app y se muestra en el siguiente inicio de sesión.
 
 ### ASR-22 (David): Detección de fallas optimización de compras
 Como componente de Compras, cuando ocurra un error en el calculo de optimización de compras mientras el sistema esta en operación normal quiero que se este sea detectado en menos 200 ms para registrarlo. Esto debe suceder el 100% de las veces.
