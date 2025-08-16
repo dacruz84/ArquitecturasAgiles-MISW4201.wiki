@@ -64,7 +64,7 @@ Enunciado: “La plataforma debe asegurar la disponibilidad de la información d
 
 ### ASR-16:
 #### Disponibilidad del módulo de pedidos durante fallas de integración
-Como representante comercial, cuando intento crear un pedido desde la aplicación móvil, dado que las integraciones con sistemas regulatorios externos pueden estar temporalmente no disponibles o la validación de normativas tarde demasiado, quiero poder crear y registrar el pedido como borrador con estado pendiente de validación, para no perder la venta y poder completar mi visita comercial, esto debe suceder permitiendo el registro inmediato del pedido con los datos mínimos, dejando la validación como proceso diferido a completarse en ≤ 5 minutos.
+Como representante comercial, cuando intento crear un pedido desde la aplicación móvil, dado que las integraciones con sistemas regulatorios externos pueden estar temporalmente no disponibles o la validación de normativas tarde demasiado, quiero poder crear y registrar el pedido como borrador con estado pendiente de validación, para no perder la venta y poder completar mi visita comercial, esto debe suceder permitiendo el registro inmediato del pedido con los datos mínimos, dejando la validación como proceso diferido a completarse en un tiempo ≤ 5 minutos.
 
 ### ASR-17:
 #### Disponibilidad durante mantenimientos programados
@@ -75,12 +75,12 @@ Como ingeniero de infraestructura, cuando necesito actualizar algoritmos de ruta
 Como sistema de inventarios, cuando se ejecutan actualizaciones masivas de productos (carga de catálogos externos). Dado que el sistema está en operación normal y se requiere procesar hasta 5,500 referencias de productos yo quiero mantener la disponibilidad de consultas de inventario para que los comerciales puedan seguir consultando disponibilidad mientras se actualizan los catálogos. Esto debe suceder manteniendo la disponibilidad del módulo de consultas durante todo el proceso de carga masiva y el tiempo de respuesta de cada consulta ≤ 2 segundos.
 
 ### ASR-19:
-#### Borrador automático si falla la validación
-Como módulo de pedidos, cuando la validación de normativas tarde demasiado o devuelva error en la creación del pedido, dado que quiero mantener el flujo disponible sin bloquear al usuario, quiero registrar el pedido como borrador con los datos mínimos y devolver de inmediato un folio, para evitar interrupciones aunque la validación no esté disponible, esto debe suceder guardando estado borrador y permitiendo reintentar la validación más tarde.
+#### Reintento controlado en pagos fallidos
+Como módulo de pagos, cuando una solicitud al Gateway tarde más de 3 s o devuelva un error transitorio, dado que el sistema está en estado de error temporal de conexión, quiero realizar un único reintento inmediato para dar oportunidad de completar la transacción, para mantener disponible el flujo de checkout sin obligar al usuario a reiniciar todo el proceso, esto debe suceder dejando el pago en estado pendiente si el reintento también falla. Al menos el 95% de los pagos deben estar registrados correctamente en ≤ 5 s durante estados de error temporal.
 
 ### ASR-20: 
-#### Un solo reintento + token anti-duplicado
-Como módulo de pagos, cuando una solicitud de cobro al Gateway tarde demasiado o devuelva un error transitorio, dado que el usuario puede volver a intentar el pago, quiero hacer un único reintento inmediato y usar un token que evite cobros repetidos, para mantener disponible el checkout y evitar pagos duplicados, esto debe suceder dejando el pago en estado pendiente si no se confirma y permitiendo que el usuario lo intente después.
+#### token anti-duplicado (idempotencia)
+Como módulo de pagos, cuando un usuario envíe varias solicitudes de pago por reintentos manuales o fallos de conectividad, dado que el sistema se encuentra en un estado de múltiples intentos simultáneos en una alta demanda por ofertas de temporada, quiero usar un token de idempotencia por transacción, para asegurar que solo se procese un cobro único y mantener disponible el flujo de pago, esto debe suceder guardando el resultado de la primera operación válida y devolviéndolo en solicitudes posteriores con el mismo token; el tiempo de respuesta de validación del token debe ser ≤ 2 s.
 
 ### ASR-21: 
 #### Disponibilidad de notificaciones de pedido con bandeja in-app
