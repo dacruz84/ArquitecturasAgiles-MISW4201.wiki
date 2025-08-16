@@ -87,12 +87,12 @@ Como módulo de pagos, cuando un usuario envíe varias solicitudes de pago por r
 Como módulo de notificaciones, cuando se confirma un pedido, dado que en producción el proveedor externo de mensajería puede estar temporalmente indisponible, quiero guardar la notificación en una bandeja interna y mostrar un aviso en pantalla para asegurar que el usuario la reciba aun con la indisponibilidad externa. Esto debe suceder garantizando una entrega efectiva del 100% de los mensajes de notificación por intento, considerándose “entregado” si hay acuse del proveedor externo o si queda persistido en la bandeja in-app y se muestra en el siguiente inicio de sesión.
 
 ### ASR-22 (David): Detección de fallas optimización de compras
-Como componente de Compras, cuando ocurra un error en el calculo de optimización de compras mientras el sistema esta en operación normal quiero que se este sea detectado en menos 200 ms para registrarlo. Esto debe suceder el 100% de las veces.
+Como componente de Compras, cuando ocurra un error en el cálculo de optimización de compras y el sistema este degradado por dicha falla, quiero que se este sea detectado en menos 300 ms para registrarlo. Esto debe suceder el 100% de las veces.
 
 ### ASR-23 (David): Detección de fallas calculo de recomendación de abastecimiento
-Como componente de Logística, cuando ocurra un error en el calculo de recomendación de abastecimiento de pedido mientras el sistema esta en operación normal quiero que se este sea detectado en menos 200 ms para registrarlo. Esto debe suceder el 100% de las veces.
+Como componente de Logística, cuando ocurra un error en el cálculo de recomendación de abastecimiento de pedido y el sistema este degradado por dicha falla, quiero que este sea detectado en menos 300 ms para registrarlo. Esto debe suceder el 100% de las veces.
 
 ### ASR-24 (David): Detección de fallas algoritmo de recomendación de productos complementarios
-Como componente de Ventas, cuando ocurra un error en la ejecución del algoritmo de recomendaciones de productos complementarios o alternativos mientras el sistema esta en operación normal quiero que se este sea detectado en menos 200 ms para registrarlo. Esto debe suceder el 100% de las veces.
+Como componente de Ventas, cuando ocurra un error en la ejecución del algoritmo de recomendaciones de productos complementarios o alternativos y el sistema este degradado por dicha falla, quiero que se este sea detectado en menos 300 ms para registrarlo. Esto debe suceder el 100% de las veces.
 
 
