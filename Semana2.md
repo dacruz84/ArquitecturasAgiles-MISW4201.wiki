@@ -64,7 +64,7 @@ Enunciado: “La plataforma debe asegurar la disponibilidad de la información d
 
 ### ASR-16:
 #### Disponibilidad del módulo de pedidos durante fallas de integración
-Como representante comercial, cuando intento crear un pedido desde la aplicación móvil. Dado que las integraciones con sistemas regulatorios externos están temporalmente no disponibles yo quiero poder crear y registrar el pedido para que no se pierda la venta y pueda completar mi visita comercial. Esto debe suceder permitiendo el registro del pedido con validación diferida de normativas a completarse en ≤ 5 minutos.
+Como representante comercial, cuando intento crear un pedido desde la aplicación móvil, dado que las integraciones con sistemas regulatorios externos pueden estar temporalmente no disponibles o la validación de normativas tarde demasiado, quiero poder crear y registrar el pedido como borrador con estado pendiente de validación, para no perder la venta y poder completar mi visita comercial, esto debe suceder permitiendo el registro inmediato del pedido con los datos mínimos, dejando la validación como proceso diferido a completarse en ≤ 5 minutos.
 
 ### ASR-17:
 #### Disponibilidad durante mantenimientos programados
