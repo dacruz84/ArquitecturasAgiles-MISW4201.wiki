@@ -85,3 +85,14 @@ Como módulo de pagos, cuando una solicitud de cobro al Gateway tarde demasiado 
 ### ASR-21: 
 #### Fallback a bandeja in-app
 Como módulo de notificaciones, cuando falle el envío por el proveedor principal, dado que el usuario debe recibir el mensaje, quiero guardar la notificación en una bandeja interna de la aplicación y mostrar un aviso en la pantalla, para garantizar que el usuario la vea aunque falle el envío externo, esto debe suceder registrando el mensaje como pendiente y mostrándolo en el siguiente inicio de sesión.
+
+### ASR-22 (David): Detección de fallas optimización de compras
+Como componente de Compras, cuando ocurra un error en el calculo de optimización de compras mientras el sistema esta en operación normal quiero que se este sea detectado en menos 200 ms para registrarlo. Esto debe suceder el 100% de las veces.
+
+### ASR-23 (David): Detección de fallas calculo de recomendación de abastecimiento
+Como componente de Logística, cuando ocurra un error en el calculo de recomendación de abastecimiento de pedido mientras el sistema esta en operación normal quiero que se este sea detectado en menos 200 ms para registrarlo. Esto debe suceder el 100% de las veces.
+
+### ASR-24 (David): Detección de fallas algoritmo de recomendación de productos complementarios
+Como componente de Ventas, cuando ocurra un error en la ejecución del algoritmo de recomendaciones de productos complementarios o alternativos mientras el sistema esta en operación normal quiero que se este sea detectado en menos 200 ms para registrarlo. Esto debe suceder el 100% de las veces.
+
+
