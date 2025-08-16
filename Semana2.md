@@ -39,6 +39,8 @@ Como sistema de seguridad, cuando detecto accesos no permitidos o duplicación d
 ### ASR-12 Seguridad: 
 Como actor malicioso, cuando intento ejecutar un ataque de inyección SQL o XSS, dado que el sistema está en operación normal y debe ser resiliente ante vulnerabilidades conocidas, quiero que el sistema detecte y bloquee la amenaza, para evitar compromisos de seguridad, esto debe suceder con detección y bloqueo inmediato y registro en auditoría.
 
+***
+
 # ASRs de Disponibilidad
 
 ### ASR-13:
@@ -86,13 +88,14 @@ Como módulo de pagos, cuando un usuario envíe varias solicitudes de pago por r
 #### Disponibilidad de notificaciones de pedido con bandeja in-app
 Como módulo de notificaciones, cuando se confirma un pedido, dado que en producción el proveedor externo de mensajería puede estar temporalmente indisponible, quiero guardar la notificación en una bandeja interna y mostrar un aviso en pantalla para asegurar que el usuario la reciba aun con la indisponibilidad externa. Esto debe suceder garantizando una entrega efectiva del 100% de los mensajes de notificación por intento, considerándose “entregado” si hay acuse del proveedor externo o si queda persistido en la bandeja in-app y se muestra en el siguiente inicio de sesión.
 
-### ASR-22 (David): Detección de fallas optimización de compras
+### ASR-22
+#### Detección de fallas optimización de compras
 Como componente de Compras, cuando ocurra un error en el cálculo de optimización de compras y el sistema este degradado por dicha falla, quiero que se este sea detectado en menos 300 ms para registrarlo. Esto debe suceder el 100% de las veces.
 
-### ASR-23 (David): Detección de fallas calculo de recomendación de abastecimiento
+### ASR-23
+#### Detección de fallas calculo de recomendación de abastecimiento
 Como componente de Logística, cuando ocurra un error en el cálculo de recomendación de abastecimiento de pedido y el sistema este degradado por dicha falla, quiero que este sea detectado en menos 300 ms para registrarlo. Esto debe suceder el 100% de las veces.
 
-### ASR-24 (David): Detección de fallas algoritmo de recomendación de productos complementarios
+### ASR-24 
+#### Detección de fallas algoritmo de recomendación de productos complementarios
 Como componente de Ventas, cuando ocurra un error en la ejecución del algoritmo de recomendaciones de productos complementarios o alternativos y el sistema este degradado por dicha falla, quiero que se este sea detectado en menos 300 ms para registrarlo. Esto debe suceder el 100% de las veces.
-
-
