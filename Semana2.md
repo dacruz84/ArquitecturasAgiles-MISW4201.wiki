@@ -64,15 +64,15 @@ Enunciado: “La plataforma debe asegurar la disponibilidad de la información d
 
 ### ASR-D01:
 #### Disponibilidad del módulo de pedidos durante fallas de integración
-Como representante comercial, cuando intento crear un pedido desde la aplicación móvil. Dado que las integraciones con sistemas regulatorios externos están temporalmente no disponibles yo quiero poder crear y registrar el pedido para que no se pierda la venta y pueda completar mi visita comercial. Esto debe suceder permitiendo el registro del pedido con validación diferida de normativas - 5 minutos
+Como representante comercial, cuando intento crear un pedido desde la aplicación móvil. Dado que las integraciones con sistemas regulatorios externos están temporalmente no disponibles yo quiero poder crear y registrar el pedido para que no se pierda la venta y pueda completar mi visita comercial. Esto debe suceder permitiendo el registro del pedido con validación diferida de normativas a completarse en ≤ 5 minutos.
 
 ### ASR-D02:
 #### Disponibilidad durante mantenimientos programados
-Como ingeniero de infraestructura, cuando necesito actualizar algoritmos de rutas logísticas. Dado que el sistema está en operación normal y se requiere zero-downtime deployment yo quiero realizar la actualización sin interrumpir el servicio para que las operaciones críticas de logística continúen funcionando. Esto debe suceder mediante despliegue gradual sin afectar la disponibilidad del sistema
+Como ingeniero de infraestructura, cuando necesito actualizar algoritmos de rutas logísticas. Dado que el sistema está en operación normal y se requiere zero-downtime deployment yo quiero realizar la actualización sin interrumpir el servicio para que las operaciones críticas de logística continúen funcionando. Esto debe suceder mediante despliegue gradual sin afectar la disponibilidad del sistema (100% durante la actualización).
 
 ### ASR-D03:
 #### Disponibilidad durante actualización de inventarios masivos
-Como sistema de inventarios, cuando se ejecutan actualizaciones masivas de productos (carga de catálogos externos). Dado que el sistema está en operación normal y se requiere procesar hasta 5,500 referencias de productos yo quiero mantener la disponibilidad de consultas de inventario para que los comerciales puedan seguir consultando disponibilidad mientras se actualizan los catálogos. Esto debe suceder manteniendo disponibilidad del módulo de consultas durante todo el proceso de carga masiva
+Como sistema de inventarios, cuando se ejecutan actualizaciones masivas de productos (carga de catálogos externos). Dado que el sistema está en operación normal y se requiere procesar hasta 5,500 referencias de productos yo quiero mantener la disponibilidad de consultas de inventario para que los comerciales puedan seguir consultando disponibilidad mientras se actualizan los catálogos. Esto debe suceder manteniendo la disponibilidad del módulo de consultas durante todo el proceso de carga masiva y el tiempo de respuesta de cada consulta ≤ 2 segundos.
 
 ### ASR-19:
 #### Borrador automático si falla la validación
