@@ -47,22 +47,13 @@ Como actor malicioso, cuando intento ejecutar un ataque de inyección SQL o XSS,
 #### Recuperación automática tras despliegue fallido
 Como pipeline de despliegue continuo, quiero revertir automáticamente a la versión estable anterior para recuperar el servicio, dado que se detecta error crítico tras un despliegue en operación no normal, se medirá por una recuperación total en menos de 5 minutos.
 
-Enunciado: “La plataforma debe garantizar la disponibilidad del servicio durante actualizaciones y cambios, evitando interrupciones en la operación y permitiendo recuperación rápida en caso de fallas.”
-
 ### ASR-14:
 #### Reenvío de mensajes ante caída de nodo de mensajería
-Como componente de orquestación de pedidos, cuando envío un mensaje de confirmación y detecto que el nodo de mensajería principal está caído,
-dado que el sistema está en un estado parcial de servicio por fallo en la cola principal, quiero reenviar el mensaje a un nodo secundario disponible,
-para no interrumpir el flujo de confirmaciones, esto debe suceder sin pérdida de mensajes y con un retraso máximo de 5 segundos.
-
-Enunciado: “El sistema debe manejar integraciones y orquestación de pedidos en tiempo real, asegurando que la mensajería entre componentes sea confiable y sin pérdida de información, incluso en caso de fallos en nodos individuales.”
+Como componente de orquestación de pedidos, cuando envío un mensaje de confirmación y detecto que el nodo de mensajería principal está caído, dado que el sistema está en un estado parcial de servicio por fallo en la cola principal, quiero reenviar el mensaje a un nodo secundario disponible, para no interrumpir el flujo de confirmaciones, esto debe suceder sin pérdida de mensajes y con un retraso máximo de 5 segundos.
 
 ### ASR-15:
 #### Aislamiento de datos corruptos para mantener consultas operativas
-Como sistema de inventarios, cuando detecto que un lote de registros está corrupto o inconsistente en la base de datos, dado que el sistema se encuentra en un estado de recuperación de datos, quiero aislar los registros afectados y seguir sirviendo las consultas con el resto de la información íntegra,
-para mantener la disponibilidad del módulo de consultas, esto debe suceder aplicando reglas de degradación y registro de incidencia en menos de 5 segundos.
-
-Enunciado: “La plataforma debe asegurar la disponibilidad de la información de inventarios y productos, manteniendo la integridad y confiabilidad de los datos para los usuarios, aun cuando se presenten problemas en los registros.”
+Como sistema de inventarios, cuando detecto que un lote de registros está corrupto o inconsistente en la base de datos, dado que el sistema se encuentra en un estado de recuperación de datos, quiero aislar los registros afectados y seguir sirviendo las consultas con el resto de la información íntegra, para mantener la disponibilidad del módulo de consultas, esto debe suceder aplicando reglas de degradación y registro de incidencia en menos de 5 segundos.
 
 ### ASR-16:
 #### Disponibilidad del módulo de pedidos durante fallas de integración
