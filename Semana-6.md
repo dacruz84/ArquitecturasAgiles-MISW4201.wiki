@@ -16,14 +16,15 @@ Como microservicio, cuando envío un mensaje a otro servicio, dado que el sistem
 
 Como usuario autenticado, cuando dos o más usuarios intentan modificar simultáneamente la misma orden, dado que el sistema opera normalmente, quiero que solo una transacción válida sea confirmada y las demás sean rechazadas para evitar inconsistencias. Esto debe suceder el 100% de las veces. 
 
-## ASR-28 Confidencialidad - Suplantación (Transmisión) - David: 
+## ASR-28 Confidencialidad - Suplantación - David: 
 Como cliente institucional, cuando envío la información de un pedido dado que el sistema opera con normalidad, quiero que solo las personas autorizadas puedan ver el contenido para conservar su privacidad. Esto debe ocurrir el 100% de las veces.
 
-## ASR-29 Confidencialidad - Suplantación (Almacenamiento) - David: 
+## ASR-29 Confidencialidad - Suplantación - David: 
 Como MediSupply, cuando almaceno la información de los pedidos de un cliente institucional, quiero que solo las personas autorizadas puedan ver su contenido para respetar la privacidad del cliente. Esto debe ocurrir el 100% de las veces.
 
-## ASR-30 Confidencialidad - David: 
+## ASR-30 Confidencialidad - Elevación de Privilegios - David:
+Como Medisupply, cuando un usuario autenticado intente acceder a la sección administrativa, dado que el sistema se encuentra en operación normal, quiero que el mismo valide su autorización basada en roles para que solo pueda acceder a las operaciones propias de su rol. Esto debe ocurrir el 100% de las veces.
 
 
-.Esto debe ocurrir el 100% de las veces.
+
 
