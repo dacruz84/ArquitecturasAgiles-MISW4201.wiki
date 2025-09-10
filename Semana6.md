@@ -39,3 +39,18 @@ _Como_ MediSupply (módulo de seguridad), cuando un usuario inicia sesión desde
 > Daniel
 
 _Como_ usuario con rol Consulta, cuando accedo al módulo de pedidos, dado que el sistema opera normalmente, _quiero_ tener acceso solo a lectura (ver y exportar) _para_ preservar la integridad de los pedidos. <u>Esto debe ocurrir el 100% de las veces</u>.
+
+## ASR-34 Confidencialidad – Information Disclosure (Resistir):
+> Nicolas
+
+Como sistema MediSupply, cuando un usuario no autorizado intente acceder a reportes de pedidos con datos sensibles, dado que el sistema está operando normalmente, quiero enmascarar automáticamente toda la información sensible (ej. datos de clientes, cantidades, precios) para que solo los usuarios autorizados puedan verla, preservando la confidencialidad. Esto debe ocurrir el 100% de las veces.
+
+## ASR-35 Confidencialidad – Spoofing (Reaccionar):
+> Nicolas
+
+Como sistema MediSupply, cuando un usuario autenticado intente acceder desde un dispositivo desconocido o sospechoso, dado que el sistema opera normalmente, quiero enviar un reto de verificación multifactor (MFA) y notificar al equipo de seguridad para reaccionar a un posible intento de suplantación, asegurando la confidencialidad de la información. Esto debe ocurrir el 100% de las veces.
+
+## ASR-36 Confidencialidad – Elevación de Privilegios (Recuperarse):
+> Nicolas
+
+Como MediSupply, cuando se detecte que un usuario ha obtenido acceso indebido a datos confidenciales por una escalada de privilegios, dado que el sistema opera en un estado de incidente, quiero bloquear su sesión inmediatamente, revocar los tokens activos y restaurar la confidencialidad mediante un proceso de auditoría y recuperación de logs para garantizar trazabilidad. Esto debe suceder en menos de 5 minutos tras la detección.
