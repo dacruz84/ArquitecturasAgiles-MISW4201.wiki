@@ -22,17 +22,17 @@ Como usuario autenticado, cuando dos o más usuarios intentan modificar simultá
 ## ASR-28 Confidencialidad - Suplantación:
 > David 
 
-Como cliente institucional, cuando envío la información de un pedido dado que el sistema opera con normalidad, quiero que solo las personas autorizadas puedan ver el contenido para conservar su privacidad. Esto debe ocurrir el 100% de las veces.
+Como MediSuppy, cuando a un cliente institucional se le suplante su identidad y acceda al contenido del pedido dado que el sistema está en operación normal, quiero que este acceso indebido sea detectado en menos de dos segundos y que la sesión sospechosa sea bloqueada. Esto debe ocurrir el 100% de las veces.
 
 ## ASR-29 Confidencialidad - Suplantación: 
 > David
 
-Como MediSupply, cuando almaceno la información de los pedidos de un cliente institucional, quiero que solo las personas autorizadas puedan ver su contenido para respetar la privacidad del cliente. Esto debe ocurrir el 100% de las veces.
+Como MediSupply, cuando la información de un pedido almacenado sea consultada por un actor no autorizado, dado que el sistema está en operación normal, quiero que se genere una alerta y se registre el acceso en los logs de auditoría en menos de 2 segundos, para detectar violaciones de confidencialidad en los datos almacenados. Esto debe ocurrir el 100% de las veces.
 
 ## ASR-30 Confidencialidad - Elevación de Privilegios:
 > David
 
-Como Medisupply, cuando un usuario autenticado intente acceder a la sección administrativa, dado que el sistema se encuentra en operación normal, quiero que el mismo valide su autorización basada en roles para que solo pueda acceder a las operaciones propias de su rol. Esto debe ocurrir el 100% de las veces.
+Como Medisupply, cuando un usuario autenticado intente ejecutar acciones fuera de su rol (p. ej. acceder a la sección administrativa), dado que el sistema está en operación normal, quiero que esta elevación de privilegios sea detectada en menos de 300 ms y que la transacción sea cancelada inmediatamente, para prevenir la fuga de información sensible.
 
 ## ASR-31 Integridad - Tampering:
 > Daniel
