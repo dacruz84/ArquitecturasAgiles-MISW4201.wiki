@@ -62,4 +62,4 @@ Como sistema MediSupply, cuando un usuario autenticado intente acceder desde un 
 ## ASR-36 Confidencialidad – Elevación de Privilegios (Recuperarse):
 > Nicolas
 
-Como MediSupply, cuando se detecte que un usuario ha obtenido acceso indebido a datos confidenciales por una escalada de privilegios, dado que el sistema opera en un estado de incidente, quiero bloquear su sesión inmediatamente, revocar los tokens activos y restaurar la confidencialidad mediante un proceso de auditoría y recuperación de logs para garantizar trazabilidad. Esto debe suceder en menos de 5 minutos tras la detección.
+Como MediSupply, cuando se detecte que un usuario ha obtenido acceso indebido a datos confidenciales por una escalada de privilegios, dado que el sistema opera en un estado de incidente, quiero que el sistema cierre su sesión mientras restablece la confidencialidad mediante auditoría con trazabilidad. Esto debe suceder en menos de 5 minutos tras la detección.
