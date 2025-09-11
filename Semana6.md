@@ -32,7 +32,7 @@ Como MediSupply, cuando la información de un pedido almacenado sea consultada p
 ## ASR-30 Confidencialidad - Elevación de Privilegios:
 > David
 
-Como Medisupply, cuando un usuario autenticado intente ejecutar acciones fuera de su rol (p. ej. acceder a la sección administrativa), dado que el sistema está en operación normal, quiero que esta elevación de privilegios sea detectada en menos de 300 ms y que la transacción sea cancelada inmediatamente, para prevenir la fuga de información sensible.
+Como Medisupply, cuando un usuario autenticado intente ejecutar acciones fuera de su rol (p. ej. acceder a la sección administrativa), dado que el sistema está en operación normal, quiero que esta elevación de privilegios sea detectada en menos de 2 segundos y que la transacción sea cancelada inmediatamente, para prevenir la fuga de información sensible.
 
 ## ASR-31 Integridad - Tampering:
 > Daniel
