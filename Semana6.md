@@ -7,17 +7,17 @@ Como <**fuente**>, cuando <**estímulo**> dado que <**ambiente**>, quiero <**des
 ## ASR-25 Integridad - Tampering:
 > Carolina
 
-Como usuario autenticado, cuando modifico datos críticos de órdenes o inventario, dado que el sistema opera normalmente, quiero que se registre automáticamente quién realizó la acción, qué cambió, cuándo y desde dónde para garantizar la integridad y trazabilidad de la información. Esto debe suceder el 100% de las veces.
+Como sistema MediSupply, cuando un usuario autenticado intente modificar datos críticos de órdenes o inventario de forma indebida, dado que el sistema opera normalmente, quiero que se detecte el intento, se rechace la modificación y se registre automáticamente en una bitácora inmutable para garantizar integridad y trazabilidad. Esto debe suceder el 100% de las veces.
 
-## ASR-26 Integridad - Repudiation:
+## ASR-26 Integridad - Tampering:
 > Carolina 
 
-Como microservicio, cuando envío un mensaje a otro servicio, dado que el sistema opera normalmente, quiero que se valide la integridad del mensaje mediante firma digital o checksum para asegurar que no ha sido alterado durante la transmisión. Esto debe suceder el 100% de las veces.
+Como microservicio MediSupply, cuando reciba un mensaje de otro servicio que haya sido alterado durante la transmisión, dado que el sistema opera normalmente, quiero que se detecte la alteración verificando la integridad mediante firma digital o checksum y se rechace el mensaje, registrando el evento para trazabilidad. Esto debe suceder el 100% de las veces
 
 ## ASR-27 Integridad - Denial of Service (DoS):
 > Carolina
 
-Como usuario autenticado, cuando dos o más usuarios intentan modificar simultáneamente la misma orden, dado que el sistema opera normalmente, quiero que solo una transacción válida sea confirmada y las demás sean rechazadas para evitar inconsistencias. Esto debe suceder el 100% de las veces. 
+Como sistema MediSupply, cuando dos o más usuarios intenten modificar simultáneamente la misma orden para forzar inconsistencias o sobrecargar el sistema, dado que este opera normalmente, quiero que se detecte la condición de concurrencia, se confirme solo una transacción válida, se rechacen las demás y se registre el intento para evitar corrupción de datos. Esto debe suceder el 100% de las veces
 
 ## ASR-28 Confidencialidad - Suplantación:
 > David 
