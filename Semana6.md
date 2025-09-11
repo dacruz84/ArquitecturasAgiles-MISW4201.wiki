@@ -37,17 +37,17 @@ Como Medisupply, cuando un usuario autenticado intente ejecutar acciones fuera d
 ## ASR-31 Integridad - Tampering:
 > Daniel
 
-_Como_ usuario autenticado, cuando consulto inventario, dado que el sistema opera normalmente, _quiero_ ver únicamente los productos y cantidades de mi bodega activa _para_ proteger la confidencialidad y consistencia del inventario. Esto <u>debe ocurrir el 100% de las veces</u>.
+_Como_ Servicio de Inventario, cuando un usuario de bodega autenticado confirma el descargo de un pedido que incluye productos cuya bodega de origen no coincide con su bodega local, dado que el sistema opera normalmente y la consulta global de pedidos está permitida, _quiero_ rechazar la transacción de descargo _para_ preservar la integridad del inventario por bodega. Esto <u>debe ocurrir el 100% de las veces</u>.
 
-## ASR-32 Integridad - Spoofing:
+## ASR-32 Integridad - Tampering/Spoofing:
 > Daniel
 
-_Como_ MediSupply (módulo de seguridad), cuando un usuario inicia sesión desde una ubicación no habitual, dado que el sistema opera normalmente, _quiero_ solicitar verificación adicional y habilitar solo módulos no sensibles hasta completar la verificación, _para_ mantener la integridad y confidencialidad. <u>Esto debe ocurrir el 100% de las veces</u>.
+_Como_ MediSupply (módulo de seguridad), cuando un usuario ya autenticado intenta editar un pedido o confirmar un descargo de inventario desde una ubicación geográfica no habitual en la misma sesión, dado que el sistema opera normalmente, _quiero_ rechazar la operación de escritura, marcar la sesión para verificación reforzada para mantener la integridad de los datos. <u>Esto debe ocurrir el 100% de las veces</u>.
 
 ## ASR-33 Integridad - Elevation:
 > Daniel
 
-_Como_ usuario con rol Consulta, cuando accedo al módulo de pedidos, dado que el sistema opera normalmente, _quiero_ tener acceso solo a lectura (ver y exportar) _para_ preservar la integridad de los pedidos. <u>Esto debe ocurrir el 100% de las veces</u>.
+_Como_ Servicio de Pedidos, cuando un usuario con rol Consulta que ya accedió (por exposición indebida de UI o enlace directo) a una pantalla de edición intenta crear/editar/cancelar un pedido, dado que el sistema opera normalmente, _quiero_ aceptar solo lectura y rechazar cualquier escritura para preservar la integridad de los pedidos aun ante la exposición. <u>Esto debe ocurrir el 100% de las veces</u>.
 
 ## ASR-34 Confidencialidad – Information Disclosure (Resistir):
 > Nicolas
