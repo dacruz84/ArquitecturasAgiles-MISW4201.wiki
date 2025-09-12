@@ -22,17 +22,17 @@ Como sistema MediSupply, cuando dos o más usuarios intenten modificar simultán
 ## ASR-28 Confidencialidad - Suplantación:
 > David 
 
-Como MediSuppy, cuando a un cliente institucional se le suplante su identidad y acceda al contenido del pedido dado que el sistema está en operación normal, quiero que este acceso indebido sea detectado en menos de dos segundos y que la sesión sospechosa sea bloqueada. Esto debe ocurrir el 100% de las veces.
+Como MediSuppy, cuando a un cliente institucional se le suplante su identidad y acceda al contenido del pedido dado que el sistema está en operación normal, quiero que este acceso indebido sea detectado y que la sesión sospechosa sea bloqueada. Esto debe ocurrir en menos de 5 segundos.
 
 ## ASR-29 Confidencialidad - Suplantación: 
 > David
 
-Como MediSupply, cuando la información de un pedido almacenado sea consultada por un actor no autorizado, dado que el sistema está en operación normal, quiero que se genere una alerta y se registre el acceso en los logs de auditoría en menos de 2 segundos, para detectar violaciones de confidencialidad en los datos almacenados. Esto debe ocurrir el 100% de las veces.
+Como MediSupply, cuando la información de un pedido almacenado sea consultada por un actor no autorizado, dado que el sistema está en operación normal, quiero que se genere una alerta y se registre el acceso en los logs de auditoría. Esto debe ocurrir en menos de 2 segundos.
 
 ## ASR-30 Confidencialidad - Elevación de Privilegios:
 > David
 
-Como Medisupply, cuando un usuario autenticado intente ejecutar acciones fuera de su rol (p. ej. acceder a la sección administrativa), dado que el sistema está en operación normal, quiero que esta elevación de privilegios sea detectada en menos de 2 segundos y que la transacción sea cancelada inmediatamente, para prevenir la fuga de información sensible.
+Como Medisupply, cuando un usuario autenticado intente ejecutar acciones fuera de su rol (p. ej. acceder a la sección administrativa), dado que el sistema está en operación normal, quiero que este acceso sea detectado y que la transacción sea cancelada inmediatamente. Esto debe ocurir en menos de 5 segundos.
 
 ## ASR-31 Integridad - Tampering:
 > Daniel
