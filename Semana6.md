@@ -37,7 +37,7 @@ Como Medisupply, cuando un usuario autenticado intente ejecutar acciones fuera d
 ## ASR-31 Integridad - Tampering:
 > Daniel
 
-_Como_ Servicio de Inventario, cuando un usuario de bodega autenticado confirma el descargo de un pedido que incluye productos cuya bodega de origen no coincide con su bodega local, dado que el sistema opera normalmente y la consulta global de pedidos está permitida, _quiero_ rechazar la transacción de descargo _para_ preservar la integridad del inventario por bodega. Esto <u>debe ocurrir el 100% de las veces</u>.
+_Como_ Servicio de Inventario, cuando un usuario de bodega autenticado confirma la salida de inventario (es decir, descuenta existencias de una bodega para atender un pedido) y alguna línea del pedido pertenece a una bodega distinta a su bodega asignada, dado que está permitido ver pedidos de todas las bodegas en modo lectura (listar y ver detalle sin afectar existencias), _quiero_ rechazar la operación de salida de inventario (no se descuenta nada), _para_ preservar la integridad del inventario por bodega. Esto <u>debe ocurrir el 100% de las veces</u>.
 
 ## ASR-32 Integridad - Tampering/Spoofing:
 > Daniel
