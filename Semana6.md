@@ -1,9 +1,5 @@
 # ASR's Seguridad
 
-Recuerden el modelo:
-
-Como <**fuente**>, cuando <**estímulo**> dado que <**ambiente**>, quiero <**descripción funcional**> para <**respuesta**>. Esto debe suceder <**medida de a respuesta**>
-
 ## ASR-25 Integridad - Tampering:
 > Carolina
 
